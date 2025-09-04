@@ -21,9 +21,9 @@ export function Header() {
                 <Navbar openMobileMenu={openMobileMenu}/>
 
                 <div className="flex items-center gap-2 md:gap-5">
-                    <Link href="tel:+52-9618570315" className="flex items-center gap-4 cursor-pointer">
+                    <Link href="tel:+52-9631458105" className="flex items-center gap-4 cursor-pointer">
                         <BsTelephone />
-                        <span className="hidden md:block">+52 9618570315</span>
+                        <span className="hidden md:block">+52 9631458105</span>
                    </Link>
 
                     <Link href="/login" className="px-3 py-2 text-white rounded-lg bg-red-500 hover:bg-black-500">
